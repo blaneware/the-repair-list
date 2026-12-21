@@ -32,7 +32,7 @@ State pages are generated from the states present in the data. Brand pages are g
 
 Set `SEWING_PARTS_AFFILIATE_URL` to the Sewing Parts Online Awin tracking URL when one is available. If it is unset, the parts module links to `https://www.sewingpartsonline.com/` and says the affiliate link is not active.
 
-Set `SITE_URL` to the public site address so sitemap and canonical URLs are absolute.
+Sitemap, robots, and canonical URLs use `https://the-repair-list.apps.grok.bot`.
 
 ## Review submissions
 
