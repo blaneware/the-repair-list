@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import { InquiryForm } from "@/components/InquiryForm";
+import { pageMetadata } from "@/lib/metadata";
 import { getShop } from "@/lib/shops";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Submit or claim a repair shop",
   description: "Suggest a sewing machine repair shop, claim a listing, report a closure, or ask about featured placement.",
-  alternates: { canonical: "/submit" },
-};
+  path: "/submit",
+});
 
 type Props = { searchParams: Promise<{ shop?: string }> };
 

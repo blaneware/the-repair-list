@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { DirectoryBrowser } from "@/components/DirectoryBrowser";
+import { DEFAULT_DESCRIPTION, pageMetadata } from "@/lib/metadata";
 import { getBrandBySlug, getBrandsWithShops } from "@/lib/shops";
 
 type Props = { params: Promise<{ brand: string }> };
@@ -12,12 +13,18 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { brand } = await params;
   const match = getBrandBySlug(brand);
-  if (!match) return { title: "Brand not found" };
-  return {
+  if (!match) {
+    return pageMetadata({
+      title: "Brand not found",
+      description: DEFAULT_DESCRIPTION,
+      path: `/brands/${brand}`,
+    });
+  }
+  return pageMetadata({
     title: `${match.name} sewing machine repair`,
     description: `US repair shops that list ${match.name} service on their own websites.`,
-    alternates: { canonical: `/brands/${match.slug}` },
-  };
+    path: `/brands/${match.slug}`,
+  });
 }
 
 export default async function BrandPage({ params }: Props) {

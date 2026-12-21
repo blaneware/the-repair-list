@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import { DirectoryBrowser } from "@/components/DirectoryBrowser";
+import { pageMetadata } from "@/lib/metadata";
 import { getMailInShops } from "@/lib/shops";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Mail-in sewing machine repair",
   description: "US sewing machine shops that publish a mail-in or ship-in repair option.",
-  alternates: { canonical: "/mail-in" },
-};
+  path: "/mail-in",
+});
 
 export default function MailInPage() {
   const shops = getMailInShops();

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PartsModule } from "@/components/PartsModule";
 import { SERVICE_LABELS, SPECIALTY_LABELS, STATUS_LABELS, stateName, stateSlug } from "@/lib/labels";
+import { DEFAULT_DESCRIPTION, pageMetadata } from "@/lib/metadata";
 import { getShop, getShops, locationLine } from "@/lib/shops";
 import { siteUrl } from "@/lib/site";
 
@@ -15,13 +16,19 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const shop = getShop(slug);
-  if (!shop) return { title: "Shop not found" };
+  if (!shop) {
+    return pageMetadata({
+      title: "Shop not found",
+      description: DEFAULT_DESCRIPTION,
+      path: `/shops/${slug}`,
+    });
+  }
   const place = locationLine(shop);
-  return {
+  return pageMetadata({
     title: `${shop.name} in ${place}`,
     description: `${shop.summary} Last verified ${shop.lastVerified}.`,
-    alternates: { canonical: `/shops/${shop.slug}` },
-  };
+    path: `/shops/${shop.slug}`,
+  });
 }
 
 export default async function ShopPage({ params }: Props) {

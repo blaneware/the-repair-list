@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { stateName } from "@/lib/labels";
+import { pageMetadata } from "@/lib/metadata";
 import { getStatesWithShops } from "@/lib/shops";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Sewing machine repair by state",
   description: "Browse verified US sewing machine repair shops by state.",
-  alternates: { canonical: "/states" },
-};
+  path: "/states",
+});
 
 export default function StatesPage() {
   const states = getStatesWithShops();

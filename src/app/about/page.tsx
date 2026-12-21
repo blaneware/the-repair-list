@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import { getDataset, getShops } from "@/lib/shops";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "How listings are checked",
   description: "How The Repair List verifies sewing machine repair shops and what the status labels mean.",
-  alternates: { canonical: "/about" },
-};
+  path: "/about",
+});
 
 export default function AboutPage() {
   const data = getDataset();

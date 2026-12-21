@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { pageMetadata } from "@/lib/metadata";
 import { getBrandsWithShops } from "@/lib/shops";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Sewing machine repair by brand",
   description: "Find repair shops that name Singer, Bernina, Brother, Janome, and other brands on their own pages.",
-  alternates: { canonical: "/brands" },
-};
+  path: "/brands",
+});
 
 export default function BrandsPage() {
   const brands = getBrandsWithShops();
