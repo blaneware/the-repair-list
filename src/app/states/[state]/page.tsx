@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { DirectoryBrowser } from "@/components/DirectoryBrowser";
 import { stateName } from "@/lib/labels";
+import { DEFAULT_DESCRIPTION, pageMetadata } from "@/lib/metadata";
 import { getStateBySlug, getStatesWithShops } from "@/lib/shops";
 
 type Props = { params: Promise<{ state: string }> };
@@ -13,13 +14,19 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { state } = await params;
   const match = getStateBySlug(state);
-  if (!match) return { title: "State not found" };
+  if (!match) {
+    return pageMetadata({
+      title: "State not found",
+      description: DEFAULT_DESCRIPTION,
+      path: `/states/${state}`,
+    });
+  }
   const name = stateName(match.code);
-  return {
+  return pageMetadata({
     title: `Sewing machine repair in ${name}`,
     description: `Sewing machine and vintage repair shops in ${name}, including mail-in options where shops publish them.`,
-    alternates: { canonical: `/states/${match.slug}` },
-  };
+    path: `/states/${match.slug}`,
+  });
 }
 
 export default async function StatePage({ params }: Props) {

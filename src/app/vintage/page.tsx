@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import { DirectoryBrowser } from "@/components/DirectoryBrowser";
+import { pageMetadata } from "@/lib/metadata";
 import { getVintageShops } from "@/lib/shops";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Vintage sewing machine repair",
   description: "US shops that say they work on vintage, antique, or heirloom sewing machines.",
-  alternates: { canonical: "/vintage" },
-};
+  path: "/vintage",
+});
 
 export default function VintagePage() {
   const shops = getVintageShops();

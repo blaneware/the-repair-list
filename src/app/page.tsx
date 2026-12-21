@@ -1,11 +1,15 @@
 import type { Metadata } from "next";
 import { DirectoryBrowser } from "@/components/DirectoryBrowser";
 import { PartsModule } from "@/components/PartsModule";
+import { DEFAULT_DESCRIPTION, DEFAULT_TITLE, pageMetadata } from "@/lib/metadata";
 import { getDataset, getShops } from "@/lib/shops";
 
-export const metadata: Metadata = {
-  alternates: { canonical: "/" },
-};
+export const metadata: Metadata = pageMetadata({
+  title: DEFAULT_TITLE,
+  description: DEFAULT_DESCRIPTION,
+  path: "/",
+  absoluteTitle: true,
+});
 
 export default function HomePage() {
   const shops = getShops();

@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { getAffiliateOffer } from "@/lib/affiliate";
+import { pageMetadata } from "@/lib/metadata";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Affiliate disclosure",
   description: "How The Repair List handles the Sewing Parts Online parts recommendation.",
-  alternates: { canonical: "/disclosure" },
-};
+  path: "/disclosure",
+});
 
 export default function DisclosurePage() {
   const offer = getAffiliateOffer();
