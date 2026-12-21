@@ -1,6 +1,11 @@
+import type { Metadata } from "next";
 import { DirectoryBrowser } from "@/components/DirectoryBrowser";
 import { PartsModule } from "@/components/PartsModule";
 import { getDataset, getShops } from "@/lib/shops";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default function HomePage() {
   const shops = getShops();
