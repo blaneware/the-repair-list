@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20",
-  "verificationNote": "Each listing was checked against the shop's own website on 2026-12-20. Fields the site did not publish are marked not listed. Call the shop before you travel or ship a machine.",
+  "updated": "2026-12-22",
+  "verificationNote": "Each listing was checked against the shop's own website. Most listings were checked on 2026-12-20; shops added on 2026-12-22 were checked that day. Fields the site did not publish are marked not listed. Call the shop before you travel or ship a machine.",
   "shops": [
     {
       "slug": "kens-sewing-center-muscle-shoals-al",
@@ -874,6 +874,264 @@
         "https://www.qualitysewing.com/pages/location-tukwila-creative-center"
       ],
       "unverified": ["A dedicated mail-in receiving address is not listed on the service page."]
+    },
+    {
+      "slug": "catheys-sewing-and-vacuum-tucson-az",
+      "name": "Cathey's Sewing & Vacuum",
+      "city": "Tucson",
+      "state": "AZ",
+      "address": "5701 E. Speedway Blvd., Tucson, AZ 85712",
+      "phones": [
+        {
+          "label": "Speedway",
+          "number": "520-721-4000"
+        }
+      ],
+      "email": "hello@catheys.com",
+      "website": "https://catheys.com/pages/service-repair",
+      "brands": [
+        "Baby Lock",
+        "Bernina",
+        "bernette",
+        "Brother",
+        "Husqvarna Viking",
+        "Janome",
+        "Juki",
+        "Pfaff",
+        "Singer",
+        "Handi Quilter",
+        "Grace"
+      ],
+      "brandsNote": "The service page lists Baby Lock, Bernina, bernette, Brother, Grace, Handi Quilter, Husqvarna Viking, Janome, Juki, Pfaff, and Singer, and says the shop repairs most brands.",
+      "specialties": [
+        "vintage",
+        "sergers",
+        "embroidery",
+        "industrial",
+        "longarm"
+      ],
+      "services": [
+        "mail-in",
+        "drop-off"
+      ],
+      "status": "accepting",
+      "mailInPolicy": "The service page says you can ship a machine in. The customer is responsible for shipping both ways. Out-of-state customers on a service plan are also responsible for shipping to and from the shop.",
+      "turnaround": "Turnaround generally takes about 2 to 6 weeks and can take longer if a part needs to be ordered. Sewing pit stops take 48–72 hours, and not all machines qualify.",
+      "summary": "Family-owned Southern Arizona sewing and vacuum dealer since 1954, with in-house technicians at a local service center and sewing-machine drop-off at Tucson-area stores.",
+      "notes": [
+        "Walk-ins are welcome, and no appointment is needed. An online service request is optional and is not an appointment.",
+        "Every Cathey's store can check in a sewing machine: Speedway, Oracle in Oro Valley, Duval in Sahuarita, and Down the Block. The service center itself is not a customer-facing location.",
+        "Estimates are free at the counter. A sewing pit stop is a clean, oil, and minor tension adjustment for machines already in working condition.",
+        "The page says the shop services Singer 221 Featherweight and antique sewing machines, plus commercial sewing machines, sergers, multi-needle embroidery, and longarm machines.",
+        "Repairs come with a one-year labor warranty.",
+        "Speedway hours: Monday–Friday 9 AM–5 PM, Saturday 10 AM–4 PM, closed Sunday.",
+        "House calls are listed for central vacuums and Q-matic longarm robotics as an outcall, not as general sewing-machine house calls."
+      ],
+      "lastVerified": "2026-12-22",
+      "sources": [
+        "https://catheys.com/pages/service-repair"
+      ],
+      "unverified": []
+    },
+    {
+      "slug": "sewing-parts-online-dickson-tn",
+      "name": "Sewing Parts Online — Dickson Repair Center",
+      "city": "Dickson",
+      "state": "TN",
+      "address": "115 West Christi Drive, Dickson, TN 37055",
+      "phones": [
+        {
+          "label": "Shop",
+          "number": "615-740-8774"
+        }
+      ],
+      "email": "support@sewingpartsonline.com",
+      "website": "https://www.sewingpartsonline.com/pages/sewing-machine-repair-dickson-tn",
+      "brands": [
+        "Baby Lock",
+        "Brother",
+        "Bernina",
+        "Janome",
+        "Juki",
+        "Pfaff",
+        "Husqvarna Viking",
+        "Handi Quilter",
+        "Singer",
+        "Kenmore"
+      ],
+      "brandsNote": "The repair page says the shop repairs all brands, names Singer and Kenmore as examples, and lists the nine brands it sells and certifies technicians for: Baby Lock, Brother, Bernina, Janome, Juki, Pfaff, Husqvarna Viking, Handi Quilter, and Grace.",
+      "specialties": [
+        "sergers",
+        "embroidery",
+        "longarm"
+      ],
+      "services": [
+        "drop-off"
+      ],
+      "status": "confirm",
+      "mailInPolicy": null,
+      "turnaround": null,
+      "summary": "Dickson repair counter, about 35 miles west of Nashville, where certified technicians service sewing, embroidery, serger, and quilting machines in the store.",
+      "notes": [
+        "Call before you come to check bench space. If the shop is full, the page says you are put on a wait list and called when the next spot opens.",
+        "All repairs are done at the Dickson store. The page says the shop does not come to your home.",
+        "The page says older machines and machines bought elsewhere are accepted. Some older machines may need parts that are hard to find.",
+        "Published repair ranges: mechanical $89.99–$149.99, computerized $99.99–$249.99, sergers $119.99–$169.99, multi-needle embroidery $275 and up, longarms by quote.",
+        "Hours: Tuesday–Friday 9 AM–5 PM, Saturday 10 AM–4 PM, closed Sunday and Monday.",
+        "Mail-in repair is not listed on the repair page."
+      ],
+      "lastVerified": "2026-12-22",
+      "sources": [
+        "https://www.sewingpartsonline.com/pages/sewing-machine-repair-dickson-tn"
+      ],
+      "unverified": [
+        "Current intake status depends on bench space; call first.",
+        "Turnaround is not listed.",
+        "Mail-in repair is not listed."
+      ]
+    },
+    {
+      "slug": "heyde-sewing-machine-co-st-louis-mo",
+      "name": "Heyde Sewing Machine Co.",
+      "city": "St. Louis",
+      "state": "MO",
+      "address": "11960 Tesson Ferry Rd., St. Louis, MO 63128",
+      "phones": [
+        {
+          "label": "Shop",
+          "number": "314-843-1168"
+        }
+      ],
+      "email": "sales@heydesewing.com",
+      "website": "https://www.heydesewing.com/service-department.htm",
+      "brands": [
+        "Brother",
+        "Bernina"
+      ],
+      "brandsNote": "Authorized sales and service center for Brother and Bernina. The service page says the shop repairs all brands of household sewing and embroidery machines and sergers.",
+      "specialties": [
+        "sergers",
+        "embroidery"
+      ],
+      "services": [
+        "drop-off"
+      ],
+      "status": "confirm",
+      "mailInPolicy": null,
+      "turnaround": "The service page says to check with the team for the current turnaround time. 24-hour rush service is available for a nominal fee.",
+      "summary": "St. Louis Brother and Bernina sales and service center with two full-time factory-trained technicians repairing household sewing, embroidery, and serger machines on the premises.",
+      "notes": [
+        "A free estimate is given at check-in. A $50 deposit starts the service and is deducted from the service fee, or applied to the bench fee if the machine is not serviced or parts are unavailable.",
+        "The service department has a bench fee no matter how small the job. All repairs receive a new needle at a charge.",
+        "Repairs carry a 30-day guarantee.",
+        "Warranty work on dealer machines requires a receipt.",
+        "Mail-in repair is not listed on the service page."
+      ],
+      "lastVerified": "2026-12-22",
+      "sources": [
+        "https://www.heydesewing.com/service-department.htm"
+      ],
+      "unverified": [
+        "Current intake status is not published.",
+        "Mail-in repair is not listed."
+      ]
+    },
+    {
+      "slug": "houston-sewing-repair-houston-tx",
+      "name": "Houston Sewing Repair",
+      "city": "Houston",
+      "state": "TX",
+      "address": "101 North Loop West, Houston, TX 77008",
+      "phones": [
+        {
+          "label": "Shop",
+          "number": "888-874-4988"
+        }
+      ],
+      "email": "repair@houstonsewingrepair.com",
+      "website": "https://houstonsewingrepair.com/",
+      "brands": [
+        "Singer",
+        "Brother",
+        "Janome",
+        "Juki",
+        "Baby Lock",
+        "Bernina",
+        "Pfaff",
+        "EuroPro"
+      ],
+      "brandsNote": "The homepage names Singer, EuroPro, Brother, Janome, Juki, Baby Lock, Bernina, and Pfaff, and says other major brands can be serviced. The technician also lists home and industrial models.",
+      "specialties": [
+        "sergers",
+        "industrial"
+      ],
+      "services": [
+        "drop-off"
+      ],
+      "status": "confirm",
+      "mailInPolicy": null,
+      "turnaround": "Most repairs are completed within one week or less. Complex issues may take additional time.",
+      "summary": "Houston sewing machine and serger repair shop with published prices, a photo-quote step, and appointment drop-off.",
+      "notes": [
+        "Upload photos for a free quote, then schedule a drop-off. The shop operates by appointment only.",
+        "Published prices: $50 diagnostic applied toward the repair, $99 annual maintenance, $119 serger timing, $139 tension and mechanical repair, and a $199 full service package. Most repairs are listed at $99–$199.",
+        "Repairs include a warranty on parts and labor, typically 90 days.",
+        "The owner, Edward, is listed as the sole technician.",
+        "Mail-in repair is not listed. Pickup and delivery are not currently offered."
+      ],
+      "lastVerified": "2026-12-22",
+      "sources": [
+        "https://houstonsewingrepair.com/"
+      ],
+      "unverified": [
+        "Current intake status is not published beyond appointment drop-off.",
+        "Mail-in repair is not listed."
+      ]
+    },
+    {
+      "slug": "carolina-sew-n-vac-raleigh-nc",
+      "name": "Carolina Sew n Vac",
+      "city": "Raleigh",
+      "state": "NC",
+      "address": "6320 Capital Blvd., Raleigh, NC 27616",
+      "phones": [
+        {
+          "label": "Shop",
+          "number": "919-873-1981"
+        }
+      ],
+      "email": "carolinasewnvacraleigh@gmail.com",
+      "website": "https://carolinasewnvacraleigh.com/pages/repair",
+      "brands": [
+        "Baby Lock"
+      ],
+      "brandsNote": "The repair page names Baby Lock serger service. A broader brand list is not published on that page.",
+      "specialties": [
+        "sergers",
+        "embroidery"
+      ],
+      "services": [
+        "drop-off",
+        "house-calls"
+      ],
+      "status": "confirm",
+      "mailInPolicy": null,
+      "turnaround": null,
+      "summary": "Raleigh sewing and embroidery repair shop with in-store service and in-home repair for machines that are too heavy or too many to transport.",
+      "notes": [
+        "Published starting prices: sewing $120–$150, flatbed embroidery $160, multi-needle embroidery $350, Baby Lock serger $150.",
+        "For in-home repair, the page asks for an email with the address, machine model, and issues so the shop can send a quote.",
+        "Mail-in repair is not listed on the repair page."
+      ],
+      "lastVerified": "2026-12-22",
+      "sources": [
+        "https://carolinasewnvacraleigh.com/pages/repair"
+      ],
+      "unverified": [
+        "Current intake status is not published.",
+        "Turnaround is not listed.",
+        "Mail-in repair is not listed."
+      ]
     }
   ]
 }
