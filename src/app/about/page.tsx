@@ -17,9 +17,8 @@ export default function AboutPage() {
       <h1>How listings are checked</h1>
       <p>
         This directory lists {shops.length} shops. Each one was checked against its own
-        website. Most listings were checked on 2026-12-20; shops added later were checked on{" "}
-        {data.updated}. Phone numbers, addresses, and policies are included only when
-        those pages published them. Missing details say “not listed.”
+        website. Listings were last checked on {data.updated}. Phone numbers, addresses, and
+        policies are included only when those pages published them. Missing details say “not listed.”
       </p>
       <h2>Status labels</h2>
       <p>
