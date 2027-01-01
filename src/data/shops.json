@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26",
-  "verificationNote": "Each listing was checked against the shop's own website. Listings were rechecked on 2026-12-26. Fields the site did not publish are marked not listed. Call the shop before you travel or ship a machine.",
+  "updated": "2026-12-31",
+  "verificationNote": "Each listing was checked against the shop's own website. Listings were rechecked on 2026-12-31. Fields the site did not publish are marked not listed. Call the shop before you travel or ship a machine.",
   "shops": [
     {
       "slug": "kens-sewing-center-muscle-shoals-al",
@@ -1022,18 +1022,18 @@
       "turnaround": "Turnaround is quoted at drop-off. Complex repairs and restorations are timed case by case.",
       "summary": "Downtown Portland shop for modern and vintage domestic machines, including tune-ups and mechanical restoration, by appointment.",
       "notes": [
-        "Checked 2026-12-26: the official site says repairs are paused and the shop is not accepting new machines right now. The site does not say the business has closed or retired.",
+        "Checked 2026-12-31: the official homepage describes repair and restoration by appointment and does not say the business is closed. A 2026-12-26 check had found a notice that repairs were paused; that notice was not on the homepage on 2026-12-31.",
         "Drop off by appointment.",
         "Can service computerized machines but cannot repair computer-related issues, and does not offer gear replacement.",
         "Does not repair Singer Touch & Sew models.",
         "Mail-in repair and house calls are not listed."
       ],
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-31",
       "sources": [
         "https://tandemsewing.com/"
       ],
       "unverified": [
-        "The shop is not accepting new repair machines while repairs are paused."
+        "Current intake status is not published beyond by-appointment drop-off."
       ]
     },
     {
@@ -2018,6 +2018,254 @@
       ],
       "unverified": [
         "Current intake status is not published.",
+        "Mail-in repair is not listed.",
+        "Email is not listed."
+      ]
+    },
+    {
+      "slug": "smith-owen-sewing-grand-rapids-mi",
+      "name": "Smith-Owen Sewing & Quilting",
+      "city": "Grand Rapids",
+      "state": "MI",
+      "address": "4051 Plainfield NE, Grand Rapids, MI 49525",
+      "phones": [
+        {
+          "label": "Shop",
+          "number": "616-361-5484"
+        }
+      ],
+      "email": "smitho@iserv.net",
+      "website": "https://www.smithowensew.com/services.htm",
+      "brands": [
+        "Husqvarna Viking",
+        "Pfaff"
+      ],
+      "brandsNote": "The shop describes itself as a Husqvarna Viking and Pfaff dealer. The service page says the repair department services all sewing machine and serger brands.",
+      "specialties": [
+        "sergers",
+        "embroidery"
+      ],
+      "services": [
+        "drop-off"
+      ],
+      "status": "confirm",
+      "mailInPolicy": null,
+      "turnaround": null,
+      "summary": "Grand Rapids sewing and quilting shop with an on-site repair department for sewing machines and sergers.",
+      "notes": [
+        "The service page describes on-site maintenance and repair of computerized sewing machines and sergers.",
+        "The homepage says the shop offers sewing, embroidery, and serger machines.",
+        "Hours on the contact page: Monday and Wednesday 9:00 AM–8:00 PM; Tuesday, Thursday, and Friday 9:00 AM–5:00 PM; Saturday 10:00 AM–4:00 PM.",
+        "Mail-in repair is not listed on the service page."
+      ],
+      "lastVerified": "2026-12-31",
+      "sources": [
+        "https://www.smithowensew.com/services.htm",
+        "https://www.smithowensew.com/",
+        "https://www.smithowensew.com/contact-us.htm"
+      ],
+      "unverified": [
+        "Current intake status is not published.",
+        "Turnaround is not listed.",
+        "Mail-in repair is not listed."
+      ]
+    },
+    {
+      "slug": "austins-sewing-center-louisville-ky",
+      "name": "Austin's Sewing Center",
+      "city": "Louisville",
+      "state": "KY",
+      "address": "5640 Bardstown Road, Louisville, KY 40291",
+      "phones": [
+        {
+          "label": "Shop",
+          "number": "502-239-2222"
+        }
+      ],
+      "email": "tpacker@austinssewingcenter.com",
+      "website": "https://www.austinssewingcenter.com/sewing-machine-services.htm",
+      "brands": [
+        "Baby Lock",
+        "Pfaff",
+        "Brother",
+        "Juki"
+      ],
+      "brandsNote": "The service page says the shop repairs all brands of sewing machines and sergers and is an authorized repair center for Baby Lock, Pfaff, Brother, and Juki.",
+      "specialties": [
+        "sergers",
+        "industrial"
+      ],
+      "services": [
+        "drop-off"
+      ],
+      "status": "confirm",
+      "mailInPolicy": null,
+      "turnaround": null,
+      "summary": "Louisville sewing center with an on-site service department for sewing machines, sergers, and industrial machines.",
+      "notes": [
+        "The service page says the shop repairs industrial machines.",
+        "Machines should be picked up within thirty days of completion.",
+        "Mail-in repair is not listed on the service page."
+      ],
+      "lastVerified": "2026-12-31",
+      "sources": [
+        "https://www.austinssewingcenter.com/sewing-machine-services.htm"
+      ],
+      "unverified": [
+        "Current intake status is not published.",
+        "Turnaround is not listed.",
+        "Mail-in repair is not listed."
+      ]
+    },
+    {
+      "slug": "affordable-sewing-vacuum-repair-albuquerque-nm",
+      "name": "Affordable Sewing & Vacuum Repair",
+      "city": "Albuquerque",
+      "state": "NM",
+      "address": "1441-A Eubank Blvd. NE, Albuquerque, NM 87112",
+      "phones": [
+        {
+          "label": "Shop",
+          "number": "505-299-2527"
+        }
+      ],
+      "email": "info@affordablesewvacrepair.com",
+      "website": "https://www.affordablesewvacrepair.com/",
+      "brands": [
+        "Brother",
+        "Baby Lock",
+        "Bernina",
+        "Pfaff",
+        "Singer",
+        "Juki",
+        "Janome",
+        "White",
+        "Consew",
+        "Elna",
+        "Kenmore"
+      ],
+      "brandsNote": "The homepage lists Brother, Baby Lock, Bernina, Pfaff, Viking, Singer, Juki, Janome, White, Consew, Elna, Pacesetter, and Kenmore among sewing machine brands the shop services.",
+      "specialties": [
+        "sergers"
+      ],
+      "services": [
+        "drop-off"
+      ],
+      "status": "confirm",
+      "mailInPolicy": null,
+      "turnaround": null,
+      "summary": "Albuquerque shop that services and repairs sewing machines and sergers, with free estimates.",
+      "notes": [
+        "The homepage says sewing and serger service starts at $59.95 and up.",
+        "Free estimates are offered when a machine is brought in.",
+        "Hours: Monday–Friday 9am–5pm, closed weekends and holidays. The site lists holiday closures, including New Year's Day 2027.",
+        "Mail-in repair is not listed on the homepage."
+      ],
+      "lastVerified": "2026-12-31",
+      "sources": [
+        "https://www.affordablesewvacrepair.com/"
+      ],
+      "unverified": [
+        "Current intake status is not published.",
+        "Turnaround for sewing machines is not listed.",
+        "Mail-in repair is not listed."
+      ]
+    },
+    {
+      "slug": "stitchin-post-little-rock-ar",
+      "name": "Stitchin' Post",
+      "city": "Little Rock",
+      "state": "AR",
+      "address": "1501 Macon Drive, Little Rock, AR 72211",
+      "phones": [
+        {
+          "label": "Shop",
+          "number": "501-227-0288"
+        }
+      ],
+      "email": "info@stitchinpostinc.com",
+      "website": "https://www.stitchinpostinc.com/",
+      "brands": [
+        "Bernina",
+        "bernette",
+        "Husqvarna Viking"
+      ],
+      "brandsNote": "The homepage says the shop is a Bernina and Husqvarna Viking dealer and authorized service center, and an authorized dealer for Bernina and bernette machines and sergers.",
+      "specialties": [
+        "sergers",
+        "embroidery"
+      ],
+      "services": [
+        "drop-off"
+      ],
+      "status": "confirm",
+      "mailInPolicy": null,
+      "turnaround": null,
+      "summary": "Little Rock fabric shop and authorized Bernina and Husqvarna Viking sewing machine service center.",
+      "notes": [
+        "Hours: Monday–Friday 10am–5pm, Saturday 10am–4pm. The homepage says the shop is closed Christmas Eve, Christmas Day, and New Year's Day.",
+        "Mail-in repair is not listed on the homepage."
+      ],
+      "lastVerified": "2026-12-31",
+      "sources": [
+        "https://www.stitchinpostinc.com/"
+      ],
+      "unverified": [
+        "Current intake status is not published.",
+        "Turnaround is not listed.",
+        "Mail-in repair is not listed."
+      ]
+    },
+    {
+      "slug": "des-moines-sewing-machine-co-des-moines-ia",
+      "name": "Des Moines Sewing Machine Co.",
+      "city": "Des Moines",
+      "state": "IA",
+      "address": "77 College Avenue, Des Moines, IA 50314",
+      "phones": [
+        {
+          "label": "Shop",
+          "number": "515-288-8269"
+        },
+        {
+          "label": "Toll-free",
+          "number": "1-800-798-8269"
+        }
+      ],
+      "email": null,
+      "website": "https://desmoinessewing.com/repairs/",
+      "brands": [
+        "Singer",
+        "Consew",
+        "Juki"
+      ],
+      "brandsNote": "The homepage says the company specializes in sales and service of Fischbein, Union Special, Newlong, Singer, Consew, and Juki. The repairs page says the shop repairs all types of machines, including antiques.",
+      "specialties": [
+        "vintage",
+        "industrial"
+      ],
+      "services": [
+        "drop-off",
+        "house-calls"
+      ],
+      "status": "confirm",
+      "mailInPolicy": null,
+      "turnaround": null,
+      "summary": "Des Moines commercial sewing machine company that repairs machines from antiques to newer models, with shop drop-off and on-site repair in Central Iowa.",
+      "notes": [
+        "Central Iowa customers can drop a machine at the shop or ask for on-site repair if the machine is too big or heavy to bring in.",
+        "Free estimates are listed on the repairs page.",
+        "Mail-in repair is not listed on the repairs page.",
+        "Email is not listed in readable text on the pages checked."
+      ],
+      "lastVerified": "2026-12-31",
+      "sources": [
+        "https://desmoinessewing.com/repairs/",
+        "https://desmoinessewing.com/"
+      ],
+      "unverified": [
+        "Current intake status is not published.",
+        "Turnaround is not listed.",
         "Mail-in repair is not listed.",
         "Email is not listed."
       ]
